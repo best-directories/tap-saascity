@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tap-saascity"
+version = "0.1.0"
+description = "Singer tap for SaaSCity (https://saascity.io) — extracts 1,600+ startup/SaaS/AI launch directories, live product listings, and weekly leaderboards via SaaSCity's keyless MCP API."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "SaaSCity", email = "support@saascity.io"}
+]
+keywords = ["meltano", "singer", "tap", "saascity", "saas", "mcp", "elt"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://saascity.io"
+Documentation = "https://saascity.io/mcp"
+Repository = "https://github.com/best-directories/tap-saascity"
+
+[project.scripts]
+tap-saascity = "tap_saascity.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tap_saascity*"]
